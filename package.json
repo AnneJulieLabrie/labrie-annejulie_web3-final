@@ -21,8 +21,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/fraunces": "^5.3.0",
     "@fontsource-variable/josefin-sans": "^5.3.0",
+    "@fontsource/cinzel-decorative": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",

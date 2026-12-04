@@ -3,8 +3,9 @@
 
 @theme {
   --font-sans: "Josefin Sans Variable";
+  --font-serif: "Cinzel Decorative"
 }
 
 @plugin "daisyui" {
-  themes: halloween --default, bumblebee;
+  themes: coffee --default, bumblebee;
 }
