@@ -2,17 +2,23 @@
   "name": "labrie-annejulie_web3-final",
   "version": "0.0.0",
   "private": true,
+  "description": "",
+  "homepage": "https://github.com/AnneJulieLabrie/labrie-annejulie_web3-final#readme",
+  "bugs": {
+    "url": "https://github.com/AnneJulieLabrie/labrie-annejulie_web3-final/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnneJulieLabrie/labrie-annejulie_web3-final.git"
+  },
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "vite.config.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
-  },
-  "devDependencies": {
-    "@vitejs/devtools": "^0.8.3",
-    "@vitejs/devtools-rolldown": "^0.8.3",
-    "@vitejs/devtools-vite": "^0.8.3",
-    "vite": "^8.4.0"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",
@@ -20,5 +26,11 @@
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",
     "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "vite": "^8.4.1"
   }
 }
