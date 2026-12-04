@@ -2,6 +2,9 @@
 @plugin "daisyui";
 
 @theme {
-  --font-sans: "Fraunces";
+  --font-sans: "Josefin Sans Variable";
 }
 
+@plugin "daisyui" {
+  themes: halloween --default, bumblebee;
+}
