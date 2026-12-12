@@ -7,14 +7,14 @@ gsapAnimations()
 
 const interrupteur = document.querySelector("#theme")
 
-if (localStorage.getItem("theme") === "dark") {
+if (localStorage.getItem("theme") === "light") {
   interrupteur.checked = true
 }
 
 interrupteur.addEventListener("change", () => {
   if (interrupteur.checked) {
-    localStorage.setItem("theme", "dark")
-  } else {
     localStorage.setItem("theme", "light")
+  } else {
+    localStorage.setItem("theme", "dark")
   }
 })

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-theme="bumblebee">
+<html lang="fr" data-theme="coffee">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="./src/style.css">
   </head>
   <body>
-    <header>
+    <header class="sticky top-0 z-1000">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
           <div class="dropdown">
@@ -25,11 +25,11 @@
           </div>
         </div>
         <div class="navbar-center">
-          <a class="text-xl">Kleftis</a>
+          <a class="text-xl font-serif font-bold">Kleftis</a>
         </div>
         <div class="navbar-end flex gap-4">
           <label class="swap swap-rotate">
-            <input type="checkbox" class="theme-controller" value="coffee" id="theme"/>
+            <input type="checkbox" class="theme-controller" value="bumblebee" id="theme"/>
             <svg
               class="swap-off h-10 w-10 fill-current"
               xmlns="http://www.w3.org/2000/svg"
@@ -54,8 +54,8 @@
       </div>  
     </header>
     
-    <main class="min-h-screen p-10">
-        <div class="flex flex-col md:flex-row justify-center items-center gap-10 p-10">
+    <main class="p-10 flex flex-col gap-10">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-10">
           <div class="card bg-base-100 w-96 shadow-sm">
             <figure>
               <img
@@ -93,20 +93,37 @@
           </div>
         </div>
 
-        <div>
-          <kbd class="kbd">W</kbd>
-          <kbd class="kbd">A</kbd>
-          <kbd class="kbd">S</kbd>
-          <kbd class="kbd">D</kbd>
-          +
-          <kbd class="kbd">shift</kbd>
+        <div class="overflow-x-auto rounded-box border border-base-content/5 bg-base-100">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Contrôles</th>
+                <th>Fonctions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <kbd class="kbd">W</kbd>
+                  <kbd class="kbd">A</kbd>
+                  <kbd class="kbd">S</kbd>
+                  <kbd class="kbd">D</kbd>
+                </td>
+                <td>Déplacement dans l'espace</td>
+              </tr>
+              <tr>
+                <td>
+                  <kbd class="kbd">Maj</kbd>
+                </td>
+                <td>Se déplacer plus rapidement</td>
+              </tr>
+              <tr>
+                <td><span class="icon-mouse"></span></td>
+                <td>Intéragir avec le HUD</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-
-        <div>
-          <kbd class="kbd">E</kbd>
-          <kbd class="kbd">F</kbd>
-        </div>
-        
     </main>
 
     <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
