@@ -7,7 +7,7 @@
     <title>Jeu</title>
     <link rel="stylesheet" href="./src/style.css">
   </head>
-  <body>
+  <body id="jeu">
     <header class="sticky top-0 z-1000">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
@@ -17,7 +17,7 @@
             </div>
             <ul
               tabindex="-1"
-              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow flex flex-col gap-2">
               <li><a href="./index.html">Accueil</a></li>
               <li><a class="bg-secondary" href="./jeu.html">Jeu</a></li>
               <li><a href="./contact.html">Contact</a></li>
@@ -56,7 +56,7 @@
     
     <main class="p-10 flex flex-col gap-10">
         <div class="flex flex-col md:flex-row justify-between items-center gap-10">
-          <div class="card bg-base-100 w-96 shadow-sm">
+          <div class="card bg-base-100 w-96 shadow-sm" id="exploration">
             <figure>
               <img
                 src="./src/assets/img/screenshots/exploration.png"/>
@@ -67,7 +67,7 @@
             </div>
           </div>
 
-          <div class="card bg-base-100 w-96 shadow-sm">
+          <div class="card bg-base-100 w-96 shadow-sm" id="reflexion">
             <figure>
               <img
                 src="./src/assets/img/screenshots/reflexion.png"/>
@@ -78,7 +78,7 @@
             </div>
           </div>
 
-          <div class="card bg-base-100 w-96 shadow-sm">
+          <div class="card bg-base-100 w-96 shadow-sm" id="discretion">
             <figure>
               <img
                 src="./src/assets/img/screenshots/discretion.png"/>
@@ -88,17 +88,9 @@
               <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
             </div>
           </div>
-        </div>
+        </div>  
 
-        <ul class="steps steps-vertical md:steps-horizontal w-full">
-          <li class="step">Introduction</li>
-          <li class="step">La cité</li>
-          <li class="step">Les égoûts</li>
-          <li class="step">Le dongeon</li>
-          <li class="step">Victoire</li>
-        </ul>
-
-        <!-- <div class="overflow-x-auto rounded-box border border-base-content/5 bg-base-100">
+        <div class="overflow-x-auto rounded-box border border-base-content/5 bg-base-100" id="controls">
           <table class="table">
             <thead>
               <tr>
@@ -128,18 +120,20 @@
               </tr>
             </tbody>
           </table>
-        </div> -->
+        </div>
 
-        <!-- <div>
-          <model-viewer
-            id="vitrine"
-            src="./modeles/book.glb"
-            loading="lazy"
-            camera-controls
-            class="w-full h-[60vh] "
-            alt="L'épée légendaire du héros">
-          </model-viewer>
-        </div> -->
+        <model-viewer
+          id="vitrine"
+          src="./modeles/book.glb"
+          loading="lazy"
+          camera-controls
+          class="w-full h-[60vh] "
+          alt="L'épée légendaire du héros">
+        </model-viewer>
+
+        <div class="min-h-screen" id="progress-container">
+
+        </div>
 
     </main>
 

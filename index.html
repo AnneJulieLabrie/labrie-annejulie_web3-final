@@ -7,7 +7,7 @@
     <title>Accueil</title>
     <link rel="stylesheet" href="./src/style.css">
   </head>
-  <body>
+  <body id="accueil">
     <header class="sticky top-0 z-1000">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
@@ -17,7 +17,7 @@
             </div>
             <ul
               tabindex="-1"
-              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow flex flex-col gap-2">
               <li><a class="bg-secondary" href="./index.html">Accueil</a></li>
               <li><a href="./jeu.html">Jeu</a></li>
               <li><a href="./contact.html">Contact</a></li>
@@ -59,15 +59,15 @@
         <div class="hero-overlay"></div>
         <div class="hero-content text-neutral-content text-center flex flex-col gap-20">
           <div class="max-w-md">
-            <h1 class="mb-5 text-5xl font-bold">Catchphrase</h1>
-            <p class="mb-5">
+            <h1 class="mb-5 text-5xl font-bold" id="hero-title">Catchphrase</h1>
+            <p class="mb-5" id="hero-text">
               Trixie, une mystérieuse marchante vous commissionne afin que vous
               récupérier son grimoire que la couronne lui a enlevé... Réussirez-vous 
               à le retrouver sans vous faire capturer?
             </p>
             <div class="flex flex-col md:flex-row justify-center align-center gap-4">
-              <a class="btn btn-primary" href="https://annejulielabrie.itch.io/kleftis">Débuter l'aventure</a>
-              <a class="btn btn-primary" href="./jeu.html">En savoir plus</a>
+              <a class="btn btn-primary" href="https://annejulielabrie.itch.io/kleftis" id="hero-button_left">Débuter l'aventure</a>
+              <a class="btn btn-primary" href="./jeu.html" id="hero-button_right">En savoir plus</a>
             </div>
           </div>
 
