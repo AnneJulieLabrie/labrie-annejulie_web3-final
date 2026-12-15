@@ -7,7 +7,7 @@
     <title>Contact</title>
     <link rel="stylesheet" href="./src/style.css">
   </head>
-  <body>
+  <body class="min-h-screen flex flex-col justify-between">
     <header class="sticky top-0 z-1000">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
@@ -54,7 +54,45 @@
       </div>  
     </header>
 
-    <main class="min-h-screen"></main>
+    <main class="flex justify-center items-center">
+
+    <div id="contact" class="flex flex-col gap-2 w-full max-w-xl">
+      <label class="floating-label">
+        <span>Courriel</span>
+        <input
+          type="email"
+          name="courriel"
+          placeholder="Courriel"
+          class="input w-full"
+          required />
+      </label>
+      
+      <label class="floating-label">
+        <span>Sujet</span>
+        <input
+          type="text"
+          name="sujet"
+          placeholder="Sujet"
+          class="input w-full"
+          required />
+      </label>
+
+      <label class="floating-label">
+        <span>Message</span>
+        <textarea
+          name="message"
+          placeholder="Message"
+          class="input w-full"
+          required
+        ></textarea>
+      </label>
+
+      <button type="submit" class="btn btn-block btn-primary">Envoyer</button>
+    </div>
+
+    <div id="retour" role="alert"></div>
+
+    </main>
 
     <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
       <aside>
