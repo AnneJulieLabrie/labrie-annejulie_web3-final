@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="./src/style.css">
   </head>
   <body id="jeu">
-    <header class="sticky top-0 z-1000">
+    <header>
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
           <div class="dropdown">
@@ -121,18 +121,38 @@
             </tbody>
           </table>
         </div>
+        
+
+        <div class="w-full h-1000px" id="progress-container">
+          <div class="relative">
+            <div class="w-[0%] h-[10px] bg-primary rounded-[100px] absolute top-[10px]" id="line-full"></div>
+          </div>
+        </div>
+
+        <!-- <div class="relative h-[1000px]" id="progress">
+          
+          <div class="h-[1000px] absolute top-0 left-1/2" id="line-container">
+            <svg id="line" class="absolute top-0 left-1/2" width="30" height="1000" viewBox="0 0 8 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="8" height="1000" rx="4" fill="#DB924C"/>
+            </svg>
+          </div>
+          
+          <div class="h-[1000px] absolute top-0 left-1/2" id="location-container">
+            <svg id="location" class="absolute top-0 left-1/2" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="15" cy="15" r="12.5" fill="white" stroke-width="5" stroke="#DB924C"/>
+            </svg>
+          </div>
+
+        </div> -->
 
         <!-- <model-viewer
           id="vitrine"
           src="./modeles/book.glb"
           loading="lazy"
           camera-controls
-          class="w-full h-[60vh] "
-          alt="L'épée légendaire du héros">
+          class="w-full h-screen "
+          alt="Livre de sort">
         </model-viewer> -->
-
-        <div class="" id="progress-container">
-        </div>
 
     </main>
 

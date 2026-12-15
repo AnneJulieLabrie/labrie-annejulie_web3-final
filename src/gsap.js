@@ -36,11 +36,25 @@ export function gsapAnimations() {
     if (document.querySelector("#jeu")) {
 
 
-        gsap.timeline()
+        /* gsap.timeline()
         .from("#exploration", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" })
         .from("#reflexion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
         .from("#discretion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
-        .from("#controls", { y: 25, opacity: 0, duration: 0.7, ease: "back" })
+        .from("#controls", { y: 25, opacity: 0, duration: 0.7, ease: "back" }) */
+
+       gsap.to("#line-full", {
+        width: "100%",
+        ease: "none",
+        scrollTrigger: {
+            trigger: "#progress-container",
+            start: "top top",
+            end: "+=1000", // l'animation termine quand 3333px ont été scrollé
+            pin: true,
+            scrub: 1,
+            markers: true,
+        },
+        });
+        
 
     }
 
