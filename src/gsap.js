@@ -41,17 +41,17 @@ export function gsapAnimations() {
         .from("#discretion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
         .from("#controls", { y: 25, opacity: 0, duration: 0.7, ease: "back" }) */
 
-        gsap.to("#intro", {
-        xPercent: -75,
-        ease: "none",
-        scrollTrigger: {
-            trigger: "#progress",
-            start: "top top",
-            end: "+=1000", // l'animation termine quand 3333px ont été scrollé
-            pin: true,
-            scrub: 1,
-            markers: true,
-        },
+        gsap.from("#intro", {
+            opacity: 0,
+            xPercent: 50,
+            scrollTrigger: {
+                trigger: "#progress",
+                start: "top top",
+                end: "+=1000",
+                pin: true,
+                scrub: 1,
+                markers: true,
+            },
         });
         
     }
