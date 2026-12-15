@@ -121,38 +121,64 @@
             </tbody>
           </table>
         </div>
-        
 
-        <div class="w-full h-1000px" id="progress-container">
-          <div class="relative">
-            <div class="w-[0%] h-[10px] bg-primary rounded-[100px] absolute top-[10px]" id="line-full"></div>
+        <section class="flex flex-col gap-4" id="progress">
+
+          <div class="card card-side bg-base-100 shadow-sm md:w-[50%]" id="intro">
+            <figure>
+              <img
+                src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+                alt="Movie" />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title">New movie is released!</h2>
+              <p>Click the button to watch on Jetflix app.</p>
+              <div class="card-actions justify-end">
+                <button class="btn btn-primary">Watch</button>
+              </div>
+            </div>
           </div>
-        </div>
-
-        <!-- <div class="relative h-[1000px]" id="progress">
           
-          <div class="h-[1000px] absolute top-0 left-1/2" id="line-container">
-            <svg id="line" class="absolute top-0 left-1/2" width="30" height="1000" viewBox="0 0 8 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect width="8" height="1000" rx="4" fill="#DB924C"/>
-            </svg>
+          <div class="card card-side bg-base-100 shadow-sm md:w-[50%]" id="niveau1">
+            <figure>
+              <img
+                src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+                alt="Movie" />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title">New movie is released!</h2>
+              <p>Click the button to watch on Jetflix app.</p>
+              <div class="card-actions justify-end">
+                <button class="btn btn-primary">Watch</button>
+              </div>
+            </div>
           </div>
           
-          <div class="h-[1000px] absolute top-0 left-1/2" id="location-container">
-            <svg id="location" class="absolute top-0 left-1/2" width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="15" cy="15" r="12.5" fill="white" stroke-width="5" stroke="#DB924C"/>
-            </svg>
+          <div class="card card-side bg-base-100 shadow-sm md:w-[50%]" id="niveau2">
+            <figure>
+              <img
+                src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+                alt="Movie" />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title">New movie is released!</h2>
+              <p>Click the button to watch on Jetflix app.</p>
+              <div class="card-actions justify-end">
+                <button class="btn btn-primary">Watch</button>
+              </div>
+            </div>
           </div>
 
-        </div> -->
+        </section>
 
-        <!-- <model-viewer
+        <model-viewer
           id="vitrine"
           src="./modeles/book.glb"
           loading="lazy"
           camera-controls
           class="w-full h-screen "
           alt="Livre de sort">
-        </model-viewer> -->
+        </model-viewer>
 
     </main>
 

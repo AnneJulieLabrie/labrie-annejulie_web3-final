@@ -22,8 +22,9 @@ export function gsapAnimations() {
         .from(tableauHeroDesc.words, {
             y: 15,
             opacity: 0,
-            stagger: 0.05
+            stagger: 0.05,
         })
+
         .fromTo("#hero-button_left", { opacity: 0, scale: 0.3 }, { 
             opacity: 1, scale: 1, duration: 0.5, ease: "back" 
         })
@@ -34,19 +35,17 @@ export function gsapAnimations() {
     }
 
     if (document.querySelector("#jeu")) {
-
-
         /* gsap.timeline()
         .from("#exploration", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" })
         .from("#reflexion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
         .from("#discretion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
         .from("#controls", { y: 25, opacity: 0, duration: 0.7, ease: "back" }) */
 
-       gsap.to("#line-full", {
-        width: "100%",
+        gsap.to("#intro", {
+        xPercent: -75,
         ease: "none",
         scrollTrigger: {
-            trigger: "#progress-container",
+            trigger: "#progress",
             start: "top top",
             end: "+=1000", // l'animation termine quand 3333px ont été scrollé
             pin: true,
@@ -55,7 +54,6 @@ export function gsapAnimations() {
         },
         });
         
-
     }
 
 }
