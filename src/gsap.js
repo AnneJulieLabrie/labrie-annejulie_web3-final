@@ -35,6 +35,7 @@ export function gsapAnimations() {
 
     if (document.querySelector("#jeu")) {
 
+
         gsap.timeline()
         .from("#exploration", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" })
         .from("#reflexion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
