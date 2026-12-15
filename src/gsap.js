@@ -35,25 +35,41 @@ export function gsapAnimations() {
     }
 
     if (document.querySelector("#jeu")) {
-        /* gsap.timeline()
+        gsap.timeline()
         .from("#exploration", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" })
         .from("#reflexion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
         .from("#discretion", { y: 25, opacity: 0, duration: 0.5, ease: "Back.easeOut" }, "-=0.25")
-        .from("#controls", { y: 25, opacity: 0, duration: 0.7, ease: "back" }) */
+        .from("#controls", { y: 25, opacity: 0, duration: 0.7, ease: "back" }) 
 
-        gsap.from("#intro", {
-            opacity: 0,
-            xPercent: 50,
+        let progress = gsap.timeline({
             scrollTrigger: {
                 trigger: "#progress",
                 start: "top top",
                 end: "+=1000",
                 pin: true,
                 scrub: 1,
-                markers: true,
+                snap: 0.25,
             },
         });
+
+        
+        progress.fromTo("#niveau0", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25})
+        progress.fromTo("#niveau0", {opacity: 1, xPercent: 0}, {opacity: 0, xPercent: 200, duration: 0.25})
+        progress.fromTo("#niveau1", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
+        progress.fromTo("#niveau1", {opacity: 1, xPercent: 0}, {opacity: 0, xPercent: 200, duration: 0.25})
+        progress.fromTo("#niveau2", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
+        progress.fromTo("#niveau2", {opacity: 1, xPercent: 0}, {opacity: 0, xPercent: 200, duration: 0.25})
+        progress.fromTo("#niveau3", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
         
     }
 
+    if (document.querySelector("#contact")) {
+
+        gsap.timeline()
+        .from("#mail", { opacity: 0, yPercent: 30, duration: 0.5 })
+        .from("#subject", { opacity: 0, yPercent: 30, duration: 0.5 }, "-=0.25")
+        .from("#message", { opacity: 0, yPercent: 30, duration: 0.5 }, "-=0.25")
+        .fromTo("#button-form", { opacity: 0, scale: 0.3 }, { opacity: 1, scale:1, duration: 0.5, ease: "back" })
+        
+    }
 }
