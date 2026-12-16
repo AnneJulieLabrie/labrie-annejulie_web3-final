@@ -7,7 +7,7 @@
     <title>Contact</title>
     <link rel="stylesheet" href="./src/style.css">
   </head>
-  <body class="min-h-screen flex flex-col justify-between" data-barba="wrapper">
+  <body data-barba="wrapper">
     <header class="sticky top-0 z-1000">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
@@ -55,11 +55,11 @@
     </header>
 
     <main data-barba="container">
+      
+    <audio src="./src/assets/audios/audio.mp3" id="audio" loop></audio>
 
-      <div class="flex justify-center items-center">
-        <audio src="./src/assets/audios/audio.mp3" id="audio" loop></audio>
-
-        <div id="contact" class="flex flex-col gap-2 p-2 w-full max-w-lg md:scale-130">
+      <div class="flex justify-center items-center h-screen">
+        <form id="contact" class="flex flex-col gap-2 p-2 w-full max-w-lg md:scale-130">
           <label class="floating-label" id="mail">
             <span>Courriel</span>
             <input
@@ -91,9 +91,8 @@
           </label>
 
           <button type="submit" class="btn btn-block btn-primary" id="button-form">Envoyer</button>
-        </div>
-
-        <div id="retour" role="alert"></div>  
+          <div id="retour" role="alert"></div>  
+        </form> 
       </div>
 
     

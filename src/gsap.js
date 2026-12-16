@@ -1,7 +1,6 @@
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { SplitText } from "gsap/SplitText"
-import { Repeat } from "lucide-static";
 
 gsap.registerPlugin(ScrollTrigger, SplitText)
 

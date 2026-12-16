@@ -1,9 +1,10 @@
 import "./style.css"
-import "./contact.js"
 import { gsapAnimations } from "./gsap.js"
 import '@fontsource-variable/josefin-sans';
 import '@fontsource/cinzel-decorative';
 import "@google/model-viewer"
+import "./contact.js"
+import "./barba.js"
 
 gsapAnimations()
 
