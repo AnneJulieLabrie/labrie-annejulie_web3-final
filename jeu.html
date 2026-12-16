@@ -46,7 +46,7 @@
             </svg>
           </label>
           <label class="swap">
-            <input type="checkbox" />
+            <input type="checkbox" id="btnAudio"/>
             <svg class="swap-on" xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-2 preview-icon"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg>
             <svg class="swap-off" xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-x preview-icon"><path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"/><path d="m16.5 14.5 5-5"/><path d="m16.5 9.5 5 5"/></svg>
           </label>
@@ -55,6 +55,9 @@
     </header>
     
     <main class="p-10 flex flex-col gap-10">
+
+      <audio src="./src/assets/audios/audio.mp3" id="audio" loop></audio>
+
         <div class="flex flex-col md:flex-row justify-between items-center gap-10">
           <div class="card bg-base-100 w-96 shadow-sm" id="exploration">
             <figure>
@@ -125,6 +128,9 @@
         <div>
           <section class="flex flex-col gap-4 w-full h-screen justify-center items-center relative overflow-hidden" id="progress">
 
+            <div class="w-[100%] h-[10px] rounded-[1000px] bg-primary absolute top-10 line" id="line-full"></div>
+            <div class="w-[100%] h-[10px] rounded-[1000px] bg-black/25 shadow-sm absolute top-10 line"></div>
+
             <div class="card md:card-side bg-base-100 shadow-sm absolute" id="niveau0">
               <figure>
                 <img
@@ -132,10 +138,8 @@
                   alt="Album" />
               </figure>
               <div class="card-body">
-                <h2 class="card-title">New album is released!</h2>
+                <h2 class="card-title">Introduction - tutoriel</h2>
                 <p>Click the button to listen on Spotiwhy app.</p>
-                <div class="card-actions justify-end">
-                </div>
               </div>
             </div>
 
@@ -146,10 +150,8 @@
                   alt="Album" />
               </figure>
               <div class="card-body">
-                <h2 class="card-title">New album is released!</h2>
+                <h2 class="card-title">Niveau 1 - La cité</h2>
                 <p>Click the button to listen on Spotiwhy app.</p>
-                <div class="card-actions justify-end">
-                </div>
               </div>
             </div>
             
@@ -160,10 +162,8 @@
                   alt="Album" />
               </figure>
               <div class="card-body">
-                <h2 class="card-title">New album is released!</h2>
+                <h2 class="card-title">Niveau 2 - Les égoûts</h2>
                 <p>Click the button to listen on Spotiwhy app.</p>
-                <div class="card-actions justify-end">
-                </div>
               </div>
             </div>
 
@@ -174,24 +174,20 @@
                   alt="Album" />
               </figure>
               <div class="card-body">
-                <h2 class="card-title">New album is released!</h2>
+                <h2 class="card-title">Niveau 3 - Le dongeon</h2>
                 <p>Click the button to listen on Spotiwhy app.</p>
-                <div class="card-actions justify-end">
-                </div>
               </div>
             </div>
 
           </section>  
-        </div>
-        
+        </div>  
 
         <model-viewer
           id="vitrine"
           src="./modeles/book.glb"
           loading="lazy"
-          camera-controls
           disable-zoom
-          class="w-full h-screen "
+          class="w-full h-screen"
           alt="Livre de sort">
         </model-viewer>
 

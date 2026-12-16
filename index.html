@@ -46,7 +46,7 @@
             </svg>
           </label>
           <label class="swap">
-            <input type="checkbox" />
+            <input type="checkbox" id="btnAudio"/>
             <svg class="swap-on" xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-2 preview-icon"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg>
             <svg class="swap-off" xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-x preview-icon"><path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"/><path d="m16.5 14.5 5-5"/><path d="m16.5 9.5 5 5"/></svg>
           </label>
@@ -55,6 +55,9 @@
     </header>
     
     <main>
+      
+      <audio src="./src/assets/audios/audio.mp3" id="audio" loop></audio>
+
       <div class="hero min-h-screen bg-fixed" style="background-image: url(./src/assets/img/hero.jpg);">
         <div class="hero-overlay"></div>
         <div class="hero-content text-neutral-content text-center flex flex-col gap-20">
@@ -70,10 +73,21 @@
               <a class="btn btn-primary" href="./jeu.html" id="hero-button_right">En savoir plus</a>
             </div>
           </div>
+      
+          <div class="stats stats-vertical md:stats-horizontal shadow" id="stats">
+            <div class="stat">
+              <div class="stat-title text-lg">Sortie</div>
+              <div class="stat-value">12/10/26</div>
+            </div>
+
+            <div class="stat">
+              <div class="stat-title text-lg">Platerforme</div>
+              <div class="stat-value">Itch.io</div>
+            </div>
+          </div>
 
         </div>
       </div>
-      
     </main>
 
     <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">

@@ -1,6 +1,7 @@
 import gsap from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
 import { SplitText } from "gsap/SplitText"
+import { Repeat } from "lucide-static";
 
 gsap.registerPlugin(ScrollTrigger, SplitText)
 
@@ -32,6 +33,8 @@ export function gsapAnimations() {
         .fromTo("#hero-button_right", { opacity: 0, scale: 0.3 }, { 
             opacity: 1, scale: 1, duration: 0.5, ease: "back" 
         }, "-=0.25")
+
+        .from("#stats", { yPercent: 20, opacity: 0, duration: 1 })
     }
 
     if (document.querySelector("#jeu")) {
@@ -54,12 +57,32 @@ export function gsapAnimations() {
 
         
         progress.fromTo("#niveau0", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25})
+        progress.fromTo("#line-full", { scaleX: 0, }, { scaleX: "25%", duration: 0.25 }, "<")
         progress.fromTo("#niveau0", {opacity: 1, xPercent: 0}, {opacity: 0, xPercent: 200, duration: 0.25})
         progress.fromTo("#niveau1", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
+        progress.fromTo("#line-full", { scaleX: "25%", }, { scaleX: "50%", duration: 0.25 }, "<")
         progress.fromTo("#niveau1", {opacity: 1, xPercent: 0}, {opacity: 0, xPercent: 200, duration: 0.25})
         progress.fromTo("#niveau2", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
+        progress.fromTo("#line-full", { scaleX: "50%", }, { scaleX: "75%", duration: 0.25 }, "<")
         progress.fromTo("#niveau2", {opacity: 1, xPercent: 0}, {opacity: 0, xPercent: 200, duration: 0.25})
         progress.fromTo("#niveau3", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
+        progress.fromTo("#line-full", { scaleX: "75%", }, { scaleX: "100%", duration: 0.25 }, "<")
+      
+        const vitrine = document.querySelector("#vitrine");
+
+        if (vitrine) {
+        const camera = { theta: 0 };
+
+        gsap.to(camera, {
+            theta: 360,
+            duration: 6,
+            ease: "none",
+            repeat: -1,
+            onUpdate: () => {
+            vitrine.cameraOrbit = `${camera.theta}deg 45deg 95%`
+            }
+        })
+        }
         
     }
 

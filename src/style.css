@@ -10,3 +10,7 @@
 @plugin "daisyui" {
   themes: coffee --default, bumblebee;
 }
+
+.line {
+  transform-origin: left bottom;
+}

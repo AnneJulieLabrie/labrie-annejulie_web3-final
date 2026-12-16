@@ -20,3 +20,19 @@ interrupteur.addEventListener("change", () => {
     localStorage.setItem("theme", "dark")
   }
 })
+
+const btnAudio = document.querySelector("#btnAudio")
+const audio = document.querySelector("#audio")
+
+btnAudio.addEventListener("click", ()=> {
+
+  if(audio.paused) {
+    audio.currentTime = 0
+    audio.play()
+  }
+
+  else {
+    audio.pause()
+  }
+    
+})
