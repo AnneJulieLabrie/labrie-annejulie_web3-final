@@ -7,7 +7,7 @@
     <title>Jeu</title>
     <link rel="stylesheet" href="./src/style.css">
   </head>
-  <body id="jeu" data-barba="wrapper">
+  <body id="jeu">
     <header class="z-1000">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
@@ -54,7 +54,7 @@
       </div>  
     </header>
     
-    <main data-barba="container">
+    <main>
       <div class="p-10 flex flex-col gap-10">
         <audio src="./src/assets/audios/audio.mp3" id="audio" loop></audio>
 
@@ -135,77 +135,36 @@
               <h2 class="text-4xl font-bold">Parcours du joueur</h2>
             </div>
             <div class="card md:card-side bg-base-100 shadow-sm absolute" id="niveau0">
-              <figure>
-                <img
-                  src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-                  alt="Album" 
-                  loading="lazy"/>
-              </figure>
               <div class="card-body">
-                <h2 class="card-title">Introduction - tutoriel</h2>
-                <p>Click the button to listen on Spotiwhy app.</p>
+                <h2 class="card-title md:text-2xl">Introduction - tutoriel</h2>
+                <p class="md:text-lg">Niveau cours simple, permettant au joueur de se familiariser avec les contrôles les méchaniques du jeu, ainsi qu'une mise en contexte de l'histoire.</p>
               </div>
             </div>
-
+            
             <div class="card md:card-side bg-base-100 shadow-sm absolute" id="niveau1">
-              <figure>
-                <img
-                  src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-                  alt="Album" 
-                  loading="lazy"/>
-              </figure>
               <div class="card-body">
-                <h2 class="card-title">Niveau 1 - La cité</h2>
-                <p>Click the button to listen on Spotiwhy app.</p>
+                <h2 class="card-title md:text-2xl">Niveau 1 - La cité</h2>
+                <p class="md:text-lg">Dans ce niveau, le joueur doit explorer les différentes zones afin d'y trouver des objets qui lui permettront de progresser. Par exemple, le joueur doit utiliser une bouteille pour distraire un garde et ramasser une roue pour débloquer le prochain niveau. </p>
               </div>
             </div>
             
             <div class="card md:card-side bg-base-100 shadow-sm absolute" id="niveau2">
-              <figure>
-                <img
-                  src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-                  alt="Album" 
-                  loading="lazy"/>
-              </figure>
               <div class="card-body">
-                <h2 class="card-title">Niveau 2 - Les égoûts</h2>
-                <p>Click the button to listen on Spotiwhy app.</p>
+                <h2 class="card-title md:text-2xl">Niveau 2 - Les égoûts</h2>
+                <p class="md:text-lg">Ce niveau introduit une méchanique complètement différente, puisqu'il s'agit d'un niveau de résolution d'énigme. Le joueur doit explorer l'environnement et trouver des indices qui lui permetteront de connaitre les angles auxquels il doit tourner les roues.</p>
               </div>
             </div>
 
             <div class="card md:card-side bg-base-100 shadow-sm absolute" id="niveau3">
-              <figure>
-                <img
-                  src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-                  alt="Album" />
-              </figure>
               <div class="card-body">
-                <h2 class="card-title">Niveau 3 - Le dongeon</h2>
-                <p>Click the button to listen on Spotiwhy app.</p>
+                <h2 class="card-title md:text-2xl">Niveau 3 - Le dongeon</h2>
+                <p class="md:text-lg">Le dernier niveau introduit encore une nouvelle mécanique. En effet, dans ce niveau le joueur doit user des cachettes se trouvant un peu partout afin de ne pas se faire attraper par les gardes.</p>
               </div>
             </div>
 
           </section>  
         </div>  
 
-        <div class="flex justify-center items-center">
-
-          <div class="w-full">
-            <div class="card bg-base-100 w-96 shadow-sm h-full">
-              <figure>
-                <img
-                  src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-                  alt="Shoes" />
-              </figure>
-              <div class="card-body">
-                <h2 class="card-title">Card Title</h2>
-                <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-                <div class="card-actions justify-end">
-                  <button class="btn btn-primary">Buy Now</button>
-                </div>
-              </div>
-            </div>
-          </div>
 
           <model-viewer
             id="vitrine"
@@ -215,8 +174,6 @@
             class="w-full h-screen"
             alt="Livre de sort">
           </model-viewer>
-
-        </div>
         
       </div>
     </main>
