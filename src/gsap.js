@@ -55,7 +55,8 @@ export function gsapAnimations() {
         });
 
         
-        progress.fromTo("#niveau0", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25})
+        progress.fromTo("#progress-title", {opacity: 1, xPercent: 0}, {opacity: 0, yPercent: 200, duration: 0.25})
+        progress.fromTo("#niveau0", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
         progress.fromTo("#line-full", { scaleX: 0, }, { scaleX: "25%", duration: 0.25 }, "<")
         progress.fromTo("#niveau0", {opacity: 1, xPercent: 0}, {opacity: 0, xPercent: 200, duration: 0.25})
         progress.fromTo("#niveau1", {opacity: 0, xPercent: -200}, {opacity: 1, xPercent: 0, duration: 0.25}, "<")
@@ -78,11 +79,13 @@ export function gsapAnimations() {
             ease: "none",
             repeat: -1,
             onUpdate: () => {
-            vitrine.cameraOrbit = `${camera.theta}deg 45deg 95%`
+            vitrine.cameraOrbit = `${camera.theta}deg 45deg 105%`
             }
         })
         }
-        
+
+
+
     }
 
     if (document.querySelector("#contact")) {

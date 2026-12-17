@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="./src/style.css">
   </head>
   <body id="jeu" data-barba="wrapper">
-    <header class="sticky top-0 z-1000">
+    <header class="z-1000">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
           <div class="dropdown">
@@ -62,33 +62,33 @@
           <div class="card bg-base-100 w-96 shadow-sm" id="exploration">
             <figure>
               <img
-                src="./src/assets/img/screenshots/exploration.png"/>
+                src="./src/assets/img/screenshots/exploration.webp"/>
             </figure>
             <div class="card-body">
               <h2 class="card-title">Exploration</h2>
-              <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+              <p>Explore le monde pour progresser et découvrir les différentes méchaniques disponibles.</p>
             </div>
           </div>
 
           <div class="card bg-base-100 w-96 shadow-sm" id="reflexion">
             <figure>
               <img
-                src="./src/assets/img/screenshots/reflexion.png"/>
+                src="./src/assets/img/screenshots/reflexion.webp"/>
             </figure>
             <div class="card-body">
               <h2 class="card-title">Réflexion</h2>
-              <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+              <p>Analyse l'environnement et résoue les différentes épreuves afin de progresser dans le jeu.</p>
             </div>
           </div>
 
           <div class="card bg-base-100 w-96 shadow-sm" id="discretion">
             <figure>
               <img
-                src="./src/assets/img/screenshots/discretion.png"/>
+                src="./src/assets/img/screenshots/discretion.webp"/>
             </figure>
             <div class="card-body">
-              <h2 class="card-title">Discrétion </h2>
-              <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+              <h2 class="card-title">Discrétion</h2>
+              <p>Analyse le parcours des ennemis et trouve le meilleur trajet pour ne pas te faire attraper.</p>
             </div>
           </div>
         </div>  
@@ -131,11 +131,15 @@
             <div class="w-[100%] h-[10px] rounded-[1000px] bg-primary absolute top-10 line" id="line-full"></div>
             <div class="w-[100%] h-[10px] rounded-[1000px] bg-black/25 shadow-sm absolute top-10 line"></div>
 
+            <div id="progress-title" class="bg-base p-6 rounded-[15px] shadow-sm">
+              <h2 class="text-4xl font-bold">Parcours du joueur</h2>
+            </div>
             <div class="card md:card-side bg-base-100 shadow-sm absolute" id="niveau0">
               <figure>
                 <img
                   src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-                  alt="Album" />
+                  alt="Album" 
+                  loading="lazy"/>
               </figure>
               <div class="card-body">
                 <h2 class="card-title">Introduction - tutoriel</h2>
@@ -147,7 +151,8 @@
               <figure>
                 <img
                   src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-                  alt="Album" />
+                  alt="Album" 
+                  loading="lazy"/>
               </figure>
               <div class="card-body">
                 <h2 class="card-title">Niveau 1 - La cité</h2>
@@ -159,7 +164,8 @@
               <figure>
                 <img
                   src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-                  alt="Album" />
+                  alt="Album" 
+                  loading="lazy"/>
               </figure>
               <div class="card-body">
                 <h2 class="card-title">Niveau 2 - Les égoûts</h2>
@@ -182,18 +188,37 @@
           </section>  
         </div>  
 
-        <model-viewer
-          id="vitrine"
-          src="./modeles/book.glb"
-          loading="lazy"
-          disable-zoom
-          class="w-full h-screen"
-          alt="Livre de sort">
-        </model-viewer>
-      </div>
+        <div class="flex justify-center items-center">
 
+          <div class="w-full">
+            <div class="card bg-base-100 w-96 shadow-sm h-full">
+              <figure>
+                <img
+                  src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                  alt="Shoes" />
+              </figure>
+              <div class="card-body">
+                <h2 class="card-title">Card Title</h2>
+                <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                <div class="card-actions justify-end">
+                  <button class="btn btn-primary">Buy Now</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <model-viewer
+            id="vitrine"
+            src="./modeles/book.glb"
+            loading="lazy"
+            disable-zoom
+            class="w-full h-screen"
+            alt="Livre de sort">
+          </model-viewer>
+
+        </div>
         
-
+      </div>
     </main>
 
     <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
