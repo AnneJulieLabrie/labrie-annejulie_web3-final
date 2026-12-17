@@ -84,7 +84,28 @@ export function gsapAnimations() {
         })
         }
 
+        let book = gsap.timeline({
+            scrollTrigger: {
+                trigger: "#book-container",
+                start: "top top",
+                end: "+=1000",
+                pin: true,
+                scrub: 1,
+                snap: 0.25,
+            },
+        });
 
+        let tableauBook = SplitText.create("#book-text", { type: "chars" });
+
+        book.fromTo("#book-text-container", {opacity: 0, yPercent: 50}, {opacity: 1, yPercent: 0, duration: 0.5})
+        book.fromTo("#vitrine", {opacity: 1}, {opacity: 0.5, duration: 0.5}, "<")
+        book.from(tableauBook.chars, {
+                    y: 100,
+                    opacity: 0,
+                    stagger: 0.02,
+                    duration: 0.5,
+                    ease: "back"
+                })
 
     }
 

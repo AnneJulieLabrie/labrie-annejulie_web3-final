@@ -37,3 +37,17 @@ btnAudio.addEventListener("click", ()=> {
   }
     
 })
+
+if (document.querySelector("#jeu")) {
+  const book = document.querySelector("#book-container")
+  const audioBook = document.querySelector("#audio-book")
+
+  book.addEventListener("mouseover", () => {
+    audioBook.play()
+  });
+
+  book.addEventListener("mouseout", () => {
+    audioBook.pause()
+  });
+
+}
